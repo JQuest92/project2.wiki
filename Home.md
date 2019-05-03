@@ -5,8 +5,8 @@ Technologies-node, express, mysql, handlebars, openmenu api (axios/ajax call), g
 
 Division of Labor-
 Denise: Front-end lead including handlebars, decision on frontend framework
-John: SQL, Passport (authentication) Lead, 
-Rob: API call to get Open Menu data to throw into SQL, Passport(authentication), User Progress bar
+John: SQL, AuthO (authentication) Lead, 
+Rob: API call to get Open Menu data to throw into SQL, AuthO(authentication), User Progress bar
 Brian: Google Maps development, render 
 BackEnd People: Routes
 
